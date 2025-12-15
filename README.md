@@ -1,1 +1,1 @@
-# checker-in-which-we-if-reminder-is-zero-or-not
+# checker-in-which-we- check if-reminder-is-even or add
